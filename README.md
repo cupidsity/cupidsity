@@ -39,8 +39,8 @@
 ## ✿ GitHub Stats ✿
 
 <a href="https://github.com/cupidsity">
-  <img height="160em" src="https://github-readme-stats-mu-seven-61.vercel.app/api?username=cupidsity&show_icons=true&hide_border=true&all_time=true&number_format=long&title_color=e69bb5&icon_color=e69bb5&text_color=555555&bg_color=fdf2f8" alt="Lilly's GitHub stats" />
-<img height="160em" src="https://github-readme-stats-mu-seven-61.vercel.app/api/top-langs/?username=cupidsity&layout=compact&hide_border=true&hide=c&title_color=e69bb5&text_color=555555&bg_color=fdf2f8" alt="Top languages" />
+  <img src="https://github-readme-stats-mu-seven-61.vercel.app/api?username=cupidsity&show_icons=true&hide_rank=true&all_time=true&number_format=long&custom_title=%E2%8B%86%20lilly%27s%20github%20stats&icon_color=e69bb5&card_width=360&title_color=d45d93&text_color=6b5560&bg_color=fff6fa&border_color=f6c9dc&border_radius=18" alt="Lilly's GitHub stats" />
+<img src="https://github-readme-stats-mu-seven-61.vercel.app/api/top-langs/?username=cupidsity&layout=compact&hide=c&langs_count=8&custom_title=%E2%8B%86%20most%20used%20languages&card_width=360&title_color=d45d93&text_color=6b5560&bg_color=fff6fa&border_color=f6c9dc&border_radius=18" alt="Top languages" />
 </a>
 
 <br/><br/>
