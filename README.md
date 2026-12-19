@@ -8,8 +8,6 @@
 
 </div>
 
----
-
 <div align="center">
 
 ## ⋆｡‧˚ʚ Hi there! I'm Lilly ɞ˚‧｡⋆
@@ -20,19 +18,6 @@
 > ⟡ &nbsp;AWS Certified Cloud Practitioner (Issued Oct 2025)  
 > ⟡ &nbsp;Also building over at [**@cupidbity**](https://github.com/cupidbity)  
 > ⟡ &nbsp;*Thanks for visiting my corner of GitHub!* ≽^•⩊•^≼
-
----
-
-<div align="center">
-
-## ⋆˙⟡ Tech Stack ⟡˙⋆
-
-[![My Skills](https://skillicons.dev/icons?i=typescript,javascript,cpp,java,c,html,css&theme=light)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=react,vite,nodejs,flutter,git,vscode&theme=light)](https://skillicons.dev)
-
-</div>
-
----
 
 <div align="center">
 
